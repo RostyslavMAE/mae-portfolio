@@ -9,7 +9,7 @@ permalink: /cv/
 
 
 ---
-
+(Currently do not have a CV)
 ## Objective
 One or two sentences: what you are studying, and what you are looking for next.
 
