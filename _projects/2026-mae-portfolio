@@ -12,13 +12,13 @@ imagealt: Document showing all work for desired answers
 ---
 
 <h2>Assignment</h2>
-<iframe src="/assets/images/Assignment.pdf" width="100%" height="700px"></iframe>
+<iframe src="{{ '/assets/images/Assignment.pdf' | relative_url }}" width="100%" height="700px"></iframe>
 
 <h2>Page 1</h2>
-<iframe src="/assets/images/Pg1.pdf" width="100%" height="700px"></iframe>
+<iframe src="{{ '/assets/images/Pg1.pdf' | relative_url }}" width="100%" height="700px"></iframe>
 
 <h2>Page 2</h2>
-<iframe src="/assets/images/Pg2.pdf" width="100%" height="700px"></iframe>
+<iframe src="{{ '/assets/images/Pg2.pdf' | relative_url }}" width="100%" height="700px"></iframe>
 
 <h2>Page 3</h2>
-<iframe src="/assets/images/Pg3.pdf" width="100%" height="700px"></iframe>
+<iframe src="{{ '/assets/images/Pg3.pdf' | relative_url }}" width="100%" height="700px"></iframe>
