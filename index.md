@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I study the intersection of electronical and mechanical systems, create projects utilizing both in CUAUV, and lead other students to do the same at Cornell Maker Club. I am looking for internship and future full-time employment in the defense industry, in aerospace or nautical, wherever wind takes me.  
